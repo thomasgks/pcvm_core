@@ -1,0 +1,26 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2026-06-27 00:00:00.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2026-06-27 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "PCVM Core",
+ "name": "PCVM API Log Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT\n\t`tabPCVM API Log`.name AS `Log:Link/PCVM API Log:160`,\n\t`tabPCVM API Log`.timestamp AS `Timestamp:Datetime:160`,\n\t`tabPCVM API Log`.endpoint AS `Endpoint:Data:220`,\n\t`tabPCVM API Log`.method AS `Method:Data:80`,\n\t`tabPCVM API Log`.status_code AS `Status Code:Int:100`,\n\t`tabPCVM API Log`.status AS `Status:Data:100`,\n\t`tabPCVM API Log`.user AS `User:Link/User:120`,\n\t`tabPCVM API Log`.customer AS `Customer:Link/Customer:140`\nFROM `tabPCVM API Log`\nORDER BY `tabPCVM API Log`.timestamp DESC\nLIMIT 500",
+ "ref_doctype": "PCVM API Log",
+ "report_name": "PCVM API Log Report",
+ "report_type": "Query Report",
+ "roles": [
+  {"role": "PCVM Administrator"},
+  {"role": "PCVM Auditor"},
+  {"role": "System Manager"}
+ ]
+}

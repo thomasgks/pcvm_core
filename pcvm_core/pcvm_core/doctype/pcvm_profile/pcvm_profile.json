@@ -1,0 +1,229 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-06-27 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer",
+  "company",
+  "column_break_1",
+  "pcvm_membership_no",
+  "enrollment_date",
+  "enrollment_source",
+  "status",
+  "section_preferences",
+  "preferred_language",
+  "preferred_notification_channel",
+  "marketing_consent",
+  "section_modules",
+  "wallet_enabled",
+  "loyalty_enabled",
+  "gift_voucher_enabled",
+  "column_break_modules",
+  "membership_enabled",
+  "campaign_enabled",
+  "section_activity",
+  "last_activity_date",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pcvm_membership_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "PCVM Membership No",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "enrollment_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Enrollment Date"
+  },
+  {
+   "default": "ERPNext",
+   "fieldname": "enrollment_source",
+   "fieldtype": "Select",
+   "label": "Enrollment Source",
+   "options": "ERPNext\nPOS\nE-Commerce\nMobile\nAPI\nImport"
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Active\nSuspended\nClosed"
+  },
+  {
+   "fieldname": "section_preferences",
+   "fieldtype": "Section Break",
+   "label": "Preferences"
+  },
+  {
+   "default": "English",
+   "fieldname": "preferred_language",
+   "fieldtype": "Select",
+   "label": "Preferred Language",
+   "options": "English\nArabic"
+  },
+  {
+   "default": "SMS",
+   "fieldname": "preferred_notification_channel",
+   "fieldtype": "Select",
+   "label": "Preferred Notification Channel",
+   "options": "SMS\nEmail\nPush\nWhatsApp"
+  },
+  {
+   "default": "0",
+   "fieldname": "marketing_consent",
+   "fieldtype": "Check",
+   "label": "Marketing Consent"
+  },
+  {
+   "fieldname": "section_modules",
+   "fieldtype": "Section Break",
+   "label": "Module Flags"
+  },
+  {
+   "default": "0",
+   "fieldname": "wallet_enabled",
+   "fieldtype": "Check",
+   "label": "Wallet Enabled"
+  },
+  {
+   "default": "0",
+   "fieldname": "loyalty_enabled",
+   "fieldtype": "Check",
+   "label": "Loyalty Enabled"
+  },
+  {
+   "default": "0",
+   "fieldname": "gift_voucher_enabled",
+   "fieldtype": "Check",
+   "label": "Gift Voucher Enabled"
+  },
+  {
+   "fieldname": "column_break_modules",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "membership_enabled",
+   "fieldtype": "Check",
+   "label": "Membership Enabled"
+  },
+  {
+   "default": "0",
+   "fieldname": "campaign_enabled",
+   "fieldtype": "Check",
+   "label": "Campaign Enabled"
+  },
+  {
+   "fieldname": "section_activity",
+   "fieldtype": "Section Break",
+   "label": "Activity"
+  },
+  {
+   "fieldname": "last_activity_date",
+   "fieldtype": "Date",
+   "label": "Last Activity Date"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-06-27 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "PCVM Core",
+ "name": "PCVM Profile",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PCVM Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PCVM Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PCVM Cashier",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "PCVM API User"
+  }
+ ],
+ "search_fields": "customer,company,pcvm_membership_no",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "pcvm_membership_no",
+ "track_changes": 1
+}

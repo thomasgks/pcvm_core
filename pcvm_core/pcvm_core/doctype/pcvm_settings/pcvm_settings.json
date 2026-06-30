@@ -1,0 +1,229 @@
+{
+ "actions": [],
+ "creation": "2026-06-27 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_general",
+  "enable_pcvm",
+  "default_company",
+  "default_currency",
+  "column_break_general",
+  "default_language",
+  "module_edition",
+  "default_authorization_method",
+  "section_modules",
+  "enable_wallet",
+  "enable_loyalty",
+  "enable_gift_voucher",
+  "enable_coupon",
+  "column_break_modules",
+  "enable_membership",
+  "enable_campaign",
+  "enable_cashback",
+  "section_platform",
+  "enable_customer_portal",
+  "enable_mobile_api",
+  "enable_api_gateway",
+  "column_break_platform",
+  "enable_notifications",
+  "enable_audit_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_general",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_pcvm",
+   "fieldtype": "Check",
+   "label": "Enable PCVM"
+  },
+  {
+   "fieldname": "default_company",
+   "fieldtype": "Link",
+   "label": "Default Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Link",
+   "label": "Default Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "column_break_general",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "English",
+   "fieldname": "default_language",
+   "fieldtype": "Select",
+   "label": "Default Language",
+   "options": "English\nArabic"
+  },
+  {
+   "default": "Starter",
+   "fieldname": "module_edition",
+   "fieldtype": "Select",
+   "label": "Module Edition",
+   "options": "Starter\nStandard\nProfessional\nEnterprise"
+  },
+  {
+   "default": "None",
+   "fieldname": "default_authorization_method",
+   "fieldtype": "Select",
+   "label": "Default Authorization Method",
+   "options": "None\nOTP\nQR Code\nPIN\nManager Approval"
+  },
+  {
+   "fieldname": "section_modules",
+   "fieldtype": "Section Break",
+   "label": "Modules"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_wallet",
+   "fieldtype": "Check",
+   "label": "Enable Wallet"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_loyalty",
+   "fieldtype": "Check",
+   "label": "Enable Loyalty"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_gift_voucher",
+   "fieldtype": "Check",
+   "label": "Enable Gift Voucher"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_coupon",
+   "fieldtype": "Check",
+   "label": "Enable Coupon"
+  },
+  {
+   "fieldname": "column_break_modules",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_membership",
+   "fieldtype": "Check",
+   "label": "Enable Membership"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_campaign",
+   "fieldtype": "Check",
+   "label": "Enable Campaign"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_cashback",
+   "fieldtype": "Check",
+   "label": "Enable Cashback"
+  },
+  {
+   "fieldname": "section_platform",
+   "fieldtype": "Section Break",
+   "label": "Platform"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_customer_portal",
+   "fieldtype": "Check",
+   "label": "Enable Customer Portal"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_mobile_api",
+   "fieldtype": "Check",
+   "label": "Enable Mobile API"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_api_gateway",
+   "fieldtype": "Check",
+   "label": "Enable API Gateway"
+  },
+  {
+   "fieldname": "column_break_platform",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_notifications",
+   "fieldtype": "Check",
+   "label": "Enable Notifications"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_audit_log",
+   "fieldtype": "Check",
+   "label": "Enable Audit Log"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-06-27 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "PCVM Core",
+ "name": "PCVM Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PCVM Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PCVM Finance Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "PCVM Manager",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

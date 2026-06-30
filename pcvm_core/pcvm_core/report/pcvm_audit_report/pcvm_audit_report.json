@@ -1,0 +1,27 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2026-06-27 00:00:00.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2026-06-27 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "PCVM Core",
+ "name": "PCVM Audit Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT\n\t`tabPCVM Audit Log`.name AS `Log:Link/PCVM Audit Log:160`,\n\t`tabPCVM Audit Log`.timestamp AS `Timestamp:Datetime:160`,\n\t`tabPCVM Audit Log`.action AS `Action:Data:120`,\n\t`tabPCVM Audit Log`.module AS `Module:Data:120`,\n\t`tabPCVM Audit Log`.reference_doctype AS `Reference DocType:Data:160`,\n\t`tabPCVM Audit Log`.reference_name AS `Reference Name:Data:160`,\n\t`tabPCVM Audit Log`.customer AS `Customer:Link/Customer:140`,\n\t`tabPCVM Audit Log`.company AS `Company:Link/Company:140`,\n\t`tabPCVM Audit Log`.user AS `User:Link/User:120`\nFROM `tabPCVM Audit Log`\nORDER BY `tabPCVM Audit Log`.timestamp DESC\nLIMIT 500",
+ "ref_doctype": "PCVM Audit Log",
+ "report_name": "PCVM Audit Report",
+ "report_type": "Query Report",
+ "roles": [
+  {"role": "PCVM Administrator"},
+  {"role": "PCVM Finance Manager"},
+  {"role": "PCVM Auditor"},
+  {"role": "System Manager"}
+ ]
+}
